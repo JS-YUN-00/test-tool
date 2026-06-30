@@ -3,6 +3,12 @@ import { cn } from '@/lib/utils'
 
 export function Label({ className, ...props }: ComponentProps<'label'>) {
   return (
-    <label className={cn('mb-1 block text-sm font-medium text-gray-700', className)} {...props} />
+    <label
+      className={cn(
+        'mb-1 block text-xs font-semibold uppercase tracking-[0.22em] text-white/72',
+        className,
+      )}
+      {...props}
+    />
   )
 }
